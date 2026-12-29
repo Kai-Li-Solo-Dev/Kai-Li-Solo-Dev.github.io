@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 385" width="880" height="385" role="img" aria-label="Ledge-Main v1 Two-Pillar 47-Set Pyramid">
+  <title>Ledge-Main v1 Two-Pillar 47-Set Pyramid</title>
+  <rect width="880" height="385" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">9. Ledge-Main v1: Two-Pillar Pyramid (47 Sets)</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Cognitive Main Base + zhiyimap Chain-1 fused with all parent generations frozen for fallback.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <rect x="315" y="96" width="250" height="52" rx="7" fill="#263d37" stroke="#56be9e" stroke-width="2"/>
+  <text x="440.0" y="118.0" fill="#56be9e" font-size="15" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Ledge-Main v1</text>
+  <text x="440.0" y="136.0" fill="#e8e6e1" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1 Unified Top  |  Detached Encoder</text>
+  <line x1="380" y1="148" x2="235" y2="178" stroke="#b3b1aa" stroke-width="1.8"/>
+  <line x1="500" y1="148" x2="645" y2="178" stroke="#b3b1aa" stroke-width="1.8"/>
+  <text x="235.0" y="194.0" fill="#e2b45d" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">PILLAR 1: MAIN BASE (23 SETS)</text>
+  <rect x="150.0" y="204" width="170" height="28" rx="4" fill="#453b28" stroke="#e2b45d" stroke-width="1.3"/>
+  <text x="235.0" y="222.0" fill="#e2b45d" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Gen-4 (1)   ·   main_base_top</text>
+  <rect x="120.0" y="238" width="230" height="28" rx="4" fill="#3b3f45" stroke="#4e535c" stroke-width="1.3"/>
+  <text x="235.0" y="256.0" fill="#e8e6e1" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Gen-3 (2)   ·   Guard + Dynamics</text>
+  <rect x="85.0" y="272" width="300" height="28" rx="4" fill="#3b3f45" stroke="#4e535c" stroke-width="1.3"/>
+  <text x="235.0" y="290.0" fill="#e8e6e1" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Gen-2 (5)   ·   5 CPT Primitives</text>
+  <rect x="55.0" y="306" width="360" height="28" rx="4" fill="#3b3f45" stroke="#4e535c" stroke-width="1.3"/>
+  <text x="235.0" y="324.0" fill="#e8e6e1" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Gen-1 (15)   ·   HardBrake, MissingSignal, Chain, Shift, Ledger</text>
+  <text x="645.0" y="194.0" fill="#78aee0" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">PILLAR 2: CHAIN-1 ZHIYIMAP (23 SETS)</text>
+  <rect x="560.0" y="204" width="170" height="28" rx="4" fill="#2b3b4a" stroke="#78aee0" stroke-width="1.3"/>
+  <text x="645.0" y="222.0" fill="#78aee0" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Top (1)   ·   chain1_top</text>
+  <rect x="530.0" y="238" width="230" height="28" rx="4" fill="#3b3f45" stroke="#4e535c" stroke-width="1.3"/>
+  <text x="645.0" y="256.0" fill="#e8e6e1" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Mid (2)   ·   Structure + Contract</text>
+  <rect x="495.0" y="272" width="300" height="28" rx="4" fill="#3b3f45" stroke="#4e535c" stroke-width="1.3"/>
+  <text x="645.0" y="290.0" fill="#e8e6e1" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Concepts (5)   ·   5 Arch Experts</text>
+  <rect x="465.0" y="306" width="360" height="28" rx="4" fill="#3b3f45" stroke="#4e535c" stroke-width="1.3"/>
+  <text x="645.0" y="324.0" fill="#e8e6e1" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Base (15)   ·   Shell, DAG, Envelope, Read, Partiality</text>
+  <rect x="36" y="346" width="808" height="28" rx="4" fill="#263d37" stroke="#56be9e" stroke-width="1"/>
+  <text x="440.0" y="364.0" fill="#56be9e" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Live AgentRoom probes:  0 false alarms on unmodified zhiyimap  |  5 real breaches &amp; 2nm yield brake caught  |  All parents unmutated</text>
+</svg>

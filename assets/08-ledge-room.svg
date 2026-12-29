@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Inside Ledge: Single-Slot AgentRoom and HumanCut Loop">
+  <title>Inside Ledge: Single-Slot AgentRoom and HumanCut Loop</title>
+  <rect width="880" height="360" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">8. Inside Ledge: Single-Slot AgentRoom</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">No pre-training / post-training split. One loop forges every generation while keeping parents frozen.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <text x="36.0" y="102.0" fill="#b3b1aa" font-size="10" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">OUTSIDE CORE</text>
+  <rect x="36" y="114" width="166" height="92" rx="6" fill="#3b3f45" stroke="#4e535c" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="119.0" y="144.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Gemma-IT CLI Box</text>
+  <text x="119.0" y="164.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Translate only</text>
+  <text x="119.0" y="184.0" fill="#e07266" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Zero judgment</text>
+  <line x1="202.0" y1="160.0" x2="234.0" y2="160.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="232.0,155.5 232.0,164.5 240.0,160.0" fill="#b3b1aa"/>
+  <text x="242.0" y="102.0" fill="#56be9e" font-size="10" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">HOMOSYS DETERMINISTIC CORE (PURE STDLIB)</text>
+  <rect x="242" y="114" width="602" height="122" rx="7" fill="#263d37" stroke="#56be9e" stroke-width="1.8"/>
+  <rect x="262" y="136" width="164" height="74" rx="6" fill="#2b3b4a" stroke="#78aee0" stroke-width="1.5"/>
+  <text x="344.0" y="164.0" fill="#78aee0" font-size="13" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1 Micro-JEPA</text>
+  <text x="344.0" y="186.0" fill="#e8e6e1" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0.25M-2M in / out</text>
+  <line x1="426.0" y1="173.0" x2="456.0" y2="173.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="454.0,168.5 454.0,177.5 462.0,173.0" fill="#b3b1aa"/>
+  <rect x="462" y="136" width="164" height="74" rx="6" fill="#3b3f45" stroke="#b3b1aa" stroke-width="1.5"/>
+  <text x="544.0" y="164.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">DiffLabeler</text>
+  <text x="544.0" y="186.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Expose splits</text>
+  <line x1="626.0" y1="173.0" x2="656.0" y2="173.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="654.0,168.5 654.0,177.5 662.0,173.0" fill="#b3b1aa"/>
+  <rect x="662" y="136" width="164" height="74" rx="6" fill="#3b3f45" stroke="#56be9e" stroke-width="1.5"/>
+  <text x="744.0" y="164.0" fill="#56be9e" font-size="13" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">VerifyGate</text>
+  <text x="744.0" y="186.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">100% Red-Line -&gt; Gen+1</text>
+  <line x1="544" y1="210" x2="544" y2="262" stroke="#e2b45d" stroke-width="1.8"/>
+  <polygon points="539.5,258 548.5,258 544,266" fill="#e2b45d"/>
+  <text x="534.0" y="250.0" fill="#e2b45d" font-size="10" font-weight="600" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">HumanCard</text>
+  <line x1="744" y1="266" x2="744" y2="216" stroke="#56be9e" stroke-width="1.8"/>
+  <polygon points="739.5,218 748.5,218 744,210" fill="#56be9e"/>
+  <text x="754.0" y="250.0" fill="#56be9e" font-size="10" font-weight="600" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Red-Line</text>
+  <rect x="454" y="266" width="390" height="54" rx="6" fill="#453b28" stroke="#e2b45d" stroke-width="1.6"/>
+  <text x="649.0" y="289.0" fill="#e2b45d" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">HUMAN TRAINER  (HumanCut)</text>
+  <text x="649.0" y="308.0" fill="#e8e6e1" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Cuts disagreements -&gt; forges Gen-(N+1); Gen-N stays FROZEN</text>
+  <rect x="36" y="266" width="386" height="54" rx="6" fill="#3b3f45" stroke="#4e535c" stroke-width="1.2"/>
+  <text x="229.0" y="289.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Detachable Training Encoder</text>
+  <text x="229.0" y="308.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Attached to forge Gen-(N+1)  |  Detached for lean inference</text>
+</svg>

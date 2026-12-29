@@ -529,12 +529,31 @@
         That is what we are building in <strong>Ledge</strong> (powered by <code>HomoSys</code>): instead of one monolithic predictor, a pure-stdlib deterministic core runs a single-slot <code>AgentRoom</code> where tiny, independent <strong>Micro-JEPA</strong> specialists (<code>~0.25M&ndash;2M</code> parameters each, node-token graph JEPAs with EMA target encoders and VICReg) enter one at a time, inspect typed code graphs, and write their understandings and <strong>differences</strong> onto a shared linear workbench.
       </p>
       <p>
-        When specialists disagree, <code>HomoSys</code> surfaces the difference as a <code>HumanCard</code>. The Human Trainer issues a <code>HumanCut</code>, which acts as a red-line supervision signal to forge the next generation (<code>Gen-N &rarr; Gen-(N+1)</code>) through a detachable training encoder &mdash; while every earlier generation stays frozen and unmutated as a verifiable fallback. A swappable local language shell (Gemma-IT CLI Box) sits strictly outside the core for translation only, with zero judgment authority.
+        There is <strong>no separate pre-training vs. post-training split</strong>. Instead of dumping the internet into one monolithic predictor and patching behavior afterward with RLHF, every generation is forged by the same deterministic loop: when specialists disagree, <code>HomoSys</code> surfaces the difference as a <code>HumanCard</code>, the Human Trainer issues a <code>HumanCut</code>, and <code>VerifyGate</code> forges <code>Gen-(N+1)</code> through a detachable training encoder &mdash; while every earlier generation stays frozen and unmutated as a verifiable fallback. A swappable local language shell (Gemma-IT CLI Box) sits strictly outside the core for translation only, with zero judgment authority.
       </p>
+    </section>
+
+    <figure>
+      <img src="assets/08-ledge-room.svg" alt="Figure 8: Inside Ledge — Single-Slot AgentRoom, HumanCut loop, and swappable CLI Box">
+      <figcaption>
+        <strong>Figure 8.</strong> Ledge combines its own deterministic harness (<code>HomoSys</code>) and PyTorch Micro-JEPA engine into one generational loop &mdash; with no pre-training / post-training split and a swappable language shell outside judgment authority.
+      </figcaption>
+    </figure>
+
+    <section class="prose">
       <p>
         Ledge has already been clean-room reconstructed through ReHarn's own KP4 gates (<code>CC &le; 6</code>, zero load events) and has forged its first <strong><code>Ledge-Main v1</code></strong> (47 Sets total): fusing a 4-generation cognitive <code>Main Base</code> pyramid (<code>15 &rarr; 5 &rarr; 2 &rarr; 1</code>, 23 Sets) with a complete 5-concept <code>zhiyimap</code> architectural chain (<code>ShellIsolation</code>, <code>TopDownDAG</code>, <code>BoundedEnvelope</code>, <code>TwoLevelRead</code>, <code>ExplicitPartiality</code>; <code>15 &rarr; 5 &rarr; 2 &rarr; 1</code>, 23 Sets). In live <code>AgentRoom</code> probes, <code>Ledge-Main v1</code> reports zero false alarms on unmodified <code>zhiyimap</code> while catching real shell-core leaks, DAG cycles, envelope budget breaches, fake citations, and cross-domain hard-brake traps &mdash; with all parent generations verified unmutated.
       </p>
+    </section>
 
+    <figure>
+      <img src="assets/09-ledge-pyramid.svg" alt="Figure 9: Ledge-Main v1 Two-Pillar 47-Set Pyramid">
+      <figcaption>
+        <strong>Figure 9.</strong> The 47-Set <code>Ledge-Main v1</code> pyramid: cognitive <code>Main Base</code> (23 Sets) + <code>zhiyimap</code> Chain-1 (23 Sets) fused under one detached-encoder top, with every parent generation frozen for fallback.
+      </figcaption>
+    </figure>
+
+    <section class="prose">
       <h2>9. The Plain Lesson</h2>
       <p>
         Do not wait for predictive agents to magically grow experiential judgment, and do not throw away their speed by doing everything by hand. Put a deterministic system at the center, keep the human on the structural cuts, isolate the agent roles behind real walls, and fold every blind spot you discover back into the system as a mandatory check.
