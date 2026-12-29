@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prediction Is Not Judgment — Human, Agent, and System</title>
+  <meta name="description" content="Why current AI agents cannot replace human structural judgment, why the System must sit at the core of the process, and empirical results from Zhiyi and ReHarn.">
+  <style>
+    :root {
+      --bg: #32353a;
+      --paper: #3b3f45;
+      --ink: #e8e6e1;
+      --muted: #b3b1aa;
+      --rule: #4e535c;
+      --accent: #56be9e;
+      --warn: #e07266;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 18px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      padding: 3.2rem 1.5rem 5rem;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    header,
+    .prose,
+    footer {
+      max-width: 680px;
+      margin-left: 0;
+    }
+
+    header {
+      margin-bottom: 2.4rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.65rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.18;
+      font-weight: 700;
+      margin: 0 0 0.7rem;
+      letter-spacing: -0.015em;
+    }
+
+    .subtitle {
+      font-size: 1.12rem;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: 0 0 1rem;
+      font-style: italic;
+    }
+
+    .meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .meta a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.42rem;
+      line-height: 1.3;
+      margin: 2.8rem 0 0.9rem;
+      padding-top: 0.4rem;
+    }
+
+    p {
+      margin: 0 0 1.2rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    a:hover {
+      color: var(--ink);
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84em;
+      background: var(--paper);
+      padding: 0.1em 0.34em;
+      border-radius: 3px;
+    }
+
+    blockquote {
+      margin: 1.6rem 0;
+      padding: 0.2rem 0 0.2rem 1.2rem;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-style: italic;
+    }
+
+    ul, ol {
+      margin: 0 0 1.3rem;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Editorial layout: prose on left, side notes on wide screens */
+    .with-note {
+      position: relative;
+      max-width: 680px;
+    }
+
+    .sidenote {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--muted);
+      background: var(--paper);
+      border-left: 2px solid var(--rule);
+      padding: 0.65rem 0.85rem;
+      margin: 1rem 0 1.4rem;
+    }
+
+    @media (min-width: 1020px) {
+      .sidenote {
+        position: absolute;
+        left: 715px;
+        top: 0.15rem;
+        width: 245px;
+        margin: 0;
+        background: transparent;
+        border-left: 1px solid var(--rule);
+        padding: 0.1rem 0 0.1rem 0.9rem;
+      }
+    }
+
+    /* Full-width figures */
+    figure {
+      margin: 2.2rem 0 2.5rem;
+      max-width: 960px;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: var(--bg);
+    }
+
+    figcaption {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--muted);
+      margin-top: 0.65rem;
+      max-width: 760px;
+    }
+
+    /* Clean data tables */
+    table {
+      width: 100%;
+      max-width: 960px;
+      border-collapse: collapse;
+      margin: 1.6rem 0 2rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.65rem;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+
+    th {
+      font-weight: 700;
+      color: var(--muted);
+      border-bottom: 2px solid var(--ink);
+      white-space: nowrap;
+    }
+
+    td.num, th.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Optional YouTube video container (uncomment in HTML once uploaded) */
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      max-width: 760px;
+      margin: 1.8rem 0 2.2rem;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: #111;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--rule);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 640px) {
+      html { font-size: 16.5px; }
+      body { padding: 2rem 1.1rem 3.5rem; }
+      h1 { font-size: 1.8rem; }
+      table { font-size: 0.78rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="kicker">Plain Truth &middot; Engineering Notes</div>
+      <h1>Prediction Is Not Judgment</h1>
+      <p class="subtitle">Why Human, Agent, and System must sit as equals — and what happened when we built Zhiyi and ReHarn around that rule.</p>
+      <div class="meta">
+        Kaiteng Tsai &middot; December 2026 &middot;
+        <a href="https://github.com/Kai-Li-Solo-Dev/ReHarn">ReHarn (Apache-2.0)</a> &middot;
+        <a href="https://github.com/Kai-Li-Solo-Dev/Zhiyi">Zhiyi</a> &middot;
+        <a href="https://github.com/Kai-Li-Solo-Dev/Kai-Li-Solo-Dev.github.io/blob/main/RESULTS.md">Verifiable Results</a> &middot;
+        <a href="results.json">results.json</a>
+      </div>
+    </header>
+
+    <!--
+      OPTIONAL YOUTUBE WALKTHROUGH SLOT:
+      When your YouTube video is uploaded, uncomment this block and replace YOUR_VIDEO_ID.
+    <section aria-label="Video walkthrough">
+      <div class="video-wrap">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/YOUR_VIDEO_ID"
+          title="ReHarn and Zhiyi Walkthrough"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+    -->
+
+    <section class="prose">
+      <p>
+        <a href="https://github.com/Kai-Li-Solo-Dev/ReHarn">ReHarn</a> and
+        <a href="https://github.com/Kai-Li-Solo-Dev/Zhiyi">Zhiyi</a> are not built to replace Claude Code, OpenCode, or any other coding auto harness. They are built to <strong>sit inside them</strong>.
+      </p>
+      <p>
+        Most people right now are arguing over two extremes: either AI agents will soon replace software engineers end-to-end, or AI is only good for autocomplete. Both miss the real structural limit of current models &mdash; which is the limit I see in current models.
+      </p>
+
+      <h2>1. Why Prediction Cannot Replace Judgment</h2>
+      <div class="with-note">
+        <p>
+          Frontier AI is a tremendous tool when used right. A predictive model operates across a neural network that resembles a human brain in surface behavior, but its base structure lacks something fundamental: it does not store and live through memory as grounded <strong>experience</strong>.
+        </p>
+        <aside class="sidenote">
+          <strong>Experience vs. prediction:</strong> An agent can retrieve facts and rank likely continuations, but it does not carry the lived consequence of why a boundary broke six months later in production.
+        </aside>
+      </div>
+      <p>
+        Making a <strong>judgment</strong> comes from experience — the ability of a software engineer to use information to make a foundational decision before ten thousand lines of code are written.
+      </p>
+      <p>
+        Therefore, when you, as a modern software engineer, make a core architectural decision, you often need to dive through layers and layers of a codebase and surface direct, deep information so <em>you</em> can see straight through the problem. Once you see it, you know which cut is right.
+      </p>
+      <p>
+        But today, this process can be helped by an agent — keeping the correctness of the agent's results in your hands — if you understand what you want and build a system to coordinate the work around both your agent's limitations and your system's capabilities.
+      </p>
+      <p>
+        However, if it were really that simple, current agents would already be 100% replacing human engineers. Put the agent in charge of that same cut, and what do you get? It can fail at the root. To an agent, two architectural paths in the cut are just differences in numbers, tokens, and code &mdash; and there can be many different paths in the first layer alone, with more layers to come. So how can a predictor be genuinely sure one foundation is right over another when every path is merely plausible? If it picks the wrong cut on turn one, you end up paying for it with layer upon layer of patches &mdash; spending more time and tokens repairing symptoms than the project is worth.
+      </p>
+
+      <blockquote>
+        Under current architectures, agents cannot replace jobs that require foundational human judgment — not because models are weak, but because fixing a wrong root cut with layers of patches costs more than involving a human at the first cut.
+      </blockquote>
+    </section>
+
+    <figure>
+      <img src="assets/01-root-cut.svg" alt="Figure 1: Agent-owned wrong root cut leading to patch layers vs Human + System clean foundation">
+      <figcaption>
+        <strong>Figure 1.</strong> Why putting prediction in charge of turn-one structure compounds cost versus letting the agent surface deep information so the human cuts the root.
+      </figcaption>
+    </figure>
+
+    <section class="prose">
+      <h2>2. Human = Agent = System</h2>
+      <div class="with-note">
+        <p>
+          If the human should not do all the mechanical work, and the agent should not own the core decisions, what holds the process together?
+        </p>
+        <aside class="sidenote">
+          <strong>Not just a human tool:</strong> The harness is designed so the System itself controls the workflow, catching the agent's blind spots at both the front and the back.
+        </aside>
+      </div>
+      <p>
+        <strong>The System itself must sit at the core.</strong> Not a thin prompt wrapper, and not a tool built only for human convenience — a deterministic system that sits between the human and the agent so that <strong>Human, Agent, and System are equally load-bearing</strong>. None is the sole main player.
+      </p>
+      <p>
+        When you design around that equilibrium, the harness frees human hands from repetitive coding and verification while locking human judgment onto the exact checkpoints that matter. The result is not <code>1 + 1</code>; it is a system that gets stronger every time an agent fails.
+      </p>
+    </section>
+
+    <figure>
+      <img src="assets/02-three-pillars.svg" alt="Figure 2: Three Equal Pillars — Human, Agent, and System with System at the core">
+      <figcaption>
+        <strong>Figure 2.</strong> Human, Agent, and System as equal pillars — with the deterministic System sitting at the core.
+      </figcaption>
+    </figure>
+
+    <section class="prose">
+      <h2>3. The Loop: From Zhiyi to Map-to-Zone to ReHarn</h2>
+      <p>
+        Both Zhiyi (for greenfield builds and full rebuilds) and ReHarn (for surgical reconstruction of existing repositories) grew out of the same four-step engineering loop:
+      </p>
+      <ol>
+        <li><strong>Spot a real blind spot in the agent</strong> — long-chat drift, silent complexity spikes, hidden environment reads, editing untouched files, or writing tests that match its own bugs.</li>
+        <li><strong>Redefine the responsibility boundary</strong> — never ask the same chat session to design, implement, and grade its own work.</li>
+        <li><strong>Build a deterministic tool for that blind spot</strong> — zero-LLM AST/complexity checks, <code>Map-to-Env</code> static scanning, live Zone tracing, OS sandboxing (<code>bwrap</code> / <code>seatbelt</code>), SHA-256 preserve locks, and operator-separated HMAC audit receipts.</li>
+        <li><strong>Fold the tool back into the System as a mandatory function</strong> inside the agent's workflow — so the System catches the agent's blind spots front and back, automatically.</li>
+      </ol>
+    </section>
+
+    <figure>
+      <img src="assets/03-evolution-loop.svg" alt="Figure 3: The 4-step harness evolution loop from Zhiyi to Map-to-Zone to ReHarn">
+      <figcaption>
+        <strong>Figure 3.</strong> The four-step loop that turned observed agent failures into Zhiyi (<code>Map &rarr; Zone</code>) and ReHarn (<code>Map-to-Env + Zone</code>).
+      </figcaption>
+    </figure>
+
+    <section class="prose">
+      <h2>4. Inside ReHarn: Roles, Blindness, and KP0–KP4</h2>
+      <p>
+        In ReHarn, a coding agent never touches an existing repository freely. The original codebase (<code>legacy_root</code>) stays <strong>100% read-only</strong>. Work moves strictly through deterministic gates (<code>KP0</code> through <code>KP4</code>) across five isolated, zero-history roles:
+      </p>
+      <ul>
+        <li><strong>KP0 (System):</strong> Zero-LLM <code>Map-to-Env</code> static scan + sandboxed Zone probe seals a <code>SurfaceBaseline</code> (exports, CLI entry points, env signals, load side effects, hit/dark spots).</li>
+        <li><strong>KP1a (Scanner, zero-history):</strong> Reads the baseline and proposes a <code>reconstruction_map.md</code>.</li>
+        <li><strong>KP1b / H1 (Human Cut):</strong> The human reviews three viewpoints (what the map tells, root causes, outcome effects), decides what stays <code>preserve</code> (byte-for-byte SHA-256 locked) vs. <code>reconstruct</code>, and locks the ability boundary.</li>
+        <li><strong>KP1c (Overall Auditor, cross-family):</strong> A different model family cold-audits the locked <code>structure_map.md</code> before any code is written.</li>
+        <li><strong>KP2a &amp; KP2b (Architect &rarr; Cross-Family Cold Auditor):</strong> Per-unit spec (<code>design.md</code>) and blind test suite (<code>test_blind.py</code>), cold-audited by another model family.</li>
+        <li><strong>KP3 (Code Builder, physically blind):</strong> Writes the replacement unit into <code>overlay/</code> while <strong>physically blocked from seeing <code>test_blind.py</code></strong> (enforced by <code>reharn packet</code>).</li>
+        <li><strong>KP4 (System + Cross-Family Diff Audit):</strong> Merges <code>overlay/</code> onto a fresh copy of <code>legacy_root</code> inside <code>bwrap</code>, verifies 100% <code>preserve</code> SHA-256 identity, static/CC/env/load gates, <code>PublicSurface</code> compatibility, blind suites, upstream tests, and final cross-family diff sign-off.</li>
+      </ul>
+      <div class="with-note">
+        <p>
+          Crucially, the Maintainer agent chatting with the human is <strong>forbidden from hand-patching</strong> any isolated role's output — not even a one-line fix. Every failure bounces back to the owning role and re-enters the gates.
+        </p>
+        <aside class="sidenote">
+          <strong>Operator separation (P9):</strong> In ReHarn <code>0.6.0</code>, the HMAC audit signing key stays outside the agent's reach (<code>0o600</code>, separate operator custody), so an agent cannot forge its own pass receipt.
+        </aside>
+      </div>
+    </section>
+
+    <figure>
+      <img src="assets/04-reharn-pipeline.svg" alt="Figure 4: ReHarn isolated zero-history roles and KP0 to KP4 deterministic gates">
+      <figcaption>
+        <strong>Figure 4.</strong> ReHarn's KP0&ndash;KP4 pipeline: isolated zero-history roles, cross-family cold audits, and a physical blindness wall hiding <code>test_blind.py</code> from <code>code_builder</code>.
+      </figcaption>
+    </figure>
+
+    <section class="prose">
+      <h2>5. Proof in Numbers: Zhiyi (Map &rarr; Zone)</h2>
+      <p>
+        When we applied this model to greenfield builds and full rebuilds in Zhiyi, two facts stood out clearly:
+      </p>
+      <ol>
+        <li><strong>The map itself transfers.</strong> In the <code>local-vault</code> benchmark (a Rust + TypeScript Markdown engine), giving <em>only</em> Zhiyi's <code>structure_map.md</code> to a plain Opus agent (Group C) reduced its tokens (88k vs. 108k–140k) and code size (1,290 vs. 1,581 nloc) while scoring 154/154 hard checks and 51/51 policy items.</li>
+        <li><strong>The deterministic pipeline is what enforces the complexity ceiling.</strong> Plain Opus with the map still hit Max CCN 24 (7 functions over CCN 10). Zhiyi (Groups A and A1) stayed at 396–455 nloc with <strong>0 functions over CCN 10</strong>.</li>
+      </ol>
+      <p>
+        When Zhiyi accumulated 18,574 lines and 37 functions above CC 10 in <code>v0.1</code>, we stopped patching it, redrew <code>structure_map.md</code>, and rebuilt <code>v0.2.0</code> from the map: product code dropped by <strong>50%</strong> (to 9,292 lines), runtime dependencies dropped to <strong>0</strong>, all 14 Core units stayed at <code>CC &le; 6</code> and <code>&le; 25</code> lines/fn, and Layer 1 Core had <strong>0 regressions</strong> across all 7 rounds of real-machine integration testing.
+      </p>
+    </section>
+
+    <figure>
+      <img src="assets/05-zhiyi-results.svg" alt="Figure 5: Zhiyi local-vault benchmark and v0.1 to v0.2.0 self-rebuild metrics">
+      <figcaption>
+        <strong>Figure 5.</strong> <code>local-vault</code> benchmark (run 2) and Zhiyi's self-rebuild from <code>v0.1</code> to <code>v0.2.0</code> (PR #162). Source: <a href="https://github.com/Kai-Li-Solo-Dev/Zhiyi/blob/main/benchmarks/README.md">Zhiyi benchmarks</a> and <a href="https://github.com/Kai-Li-Solo-Dev/Zhiyi/blob/main/docs/case-studies/v020-rebuild.md">v0.2.0 case study</a>.
+      </figcaption>
+    </figure>
+
+    <section class="prose">
+      <h2>6. Proof in Numbers: ReHarn on Real Open-Source Repos</h2>
+      <p>
+        ReHarn applies the same philosophy to existing codebases you cannot throw away. Instead of rewriting everything, the human cuts a surgical boundary: keep ~73–89% of files byte-for-byte identical, and reconstruct only the high-complexity or security-critical units.
+      </p>
+    </section>
+
+    <figure>
+      <img src="assets/06-reharn-oss.svg" alt="Figure 6: ReHarn surgical reconstructions on real open-source Python repositories">
+      <figcaption>
+        <strong>Figure 6.</strong> Four real open-source Python repositories surgically reconstructed through KP0&ndash;KP4 with untouched files SHA-256 locked and zero upstream regressions.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/07-reharn-dogfood.svg" alt="Figure 7: ReHarn self-hardening trajectory from 0.4.2 to 0.6.0">
+      <figcaption>
+        <strong>Figure 7.</strong> ReHarn dogfooding itself across five consecutive releases (<code>0.4.2 &rarr; 0.6.0</code>), growing from 303 to 641 blind tests and reaching <strong>0 dark spots</strong> across all 29 units (1,153/1,153 hit).
+      </figcaption>
+    </figure>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Repository (Pinned Ref)</th>
+          <th class="num">Repo LOC</th>
+          <th class="num">Preserved</th>
+          <th class="num">Target Max CC</th>
+          <th class="num">Blind Tests</th>
+          <th class="num">Upstream Tests</th>
+          <th>Signed-Off Patch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>lexiforest/curl_cffi</code> (<code>0.18.0b1@2002eb0</code>)</td>
+          <td class="num">13,653</td>
+          <td class="num">25/28 (89.3%)</td>
+          <td class="num">115 &rarr; &le;6</td>
+          <td class="num">129 PASS</td>
+          <td class="num">462 PASS (0 reg.)</td>
+          <td><a href="https://github.com/Kai-Li-Solo-Dev/ReHarn/blob/main/benchmarks/patches/curl_cffi_2002eb0_kp4.diff">kp4.diff</a></td>
+        </tr>
+        <tr>
+          <td><code>pypa/wheel</code> (<code>main@f5ccd6d</code>)</td>
+          <td class="num">2,641</td>
+          <td class="num">11/15 (73.3%)</td>
+          <td class="num">26 &rarr; &le;6</td>
+          <td class="num">147 PASS</td>
+          <td class="num">75 PASS (0 reg.)</td>
+          <td><a href="https://github.com/Kai-Li-Solo-Dev/ReHarn/blob/main/benchmarks/patches/wheel_f5ccd6d_kp4.diff">kp4.diff</a></td>
+        </tr>
+        <tr>
+          <td><code>kislyuk/argcomplete</code> (<code>main@b3d7e03</code>)</td>
+          <td class="num">2,191</td>
+          <td class="num">11/15 (73.3%)</td>
+          <td class="num">15 &rarr; &le;5</td>
+          <td class="num">124 + 149 sub</td>
+          <td class="num">79 OK (0 reg.)</td>
+          <td><a href="https://github.com/Kai-Li-Solo-Dev/ReHarn/blob/main/benchmarks/patches/argcomplete_b3d7e03_kp4.diff">kp4.diff</a></td>
+        </tr>
+        <tr>
+          <td><code>jaraco/jaraco.context</code> (<code>v6.0.1@088151e</code>)</td>
+          <td class="num">356</td>
+          <td class="num">0/1 (1-file)</td>
+          <td class="num">&le;5 (CVE-2026-23949)</td>
+          <td class="num">63 PASS</td>
+          <td class="num">PoC BLOCKED</td>
+          <td><a href="https://github.com/Kai-Li-Solo-Dev/ReHarn/blob/main/benchmarks/patches/jaraco.context_v6.0.1_088151e_kp4.diff">kp4.diff</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section class="prose">
+      <h2>7. Honest Boundaries and What We Chose Not to Touch</h2>
+      <p>
+        A harness that tells you to rewrite everything is broken. Human judgment also means knowing when to stop:
+      </p>
+      <ul>
+        <li><strong><code>pypa/pipx</code> (28,207 LOC) and <code>jpadilla/pyjwt</code> (3,287 LOC):</strong> After KP0+KP1a scanning, human review marked both <code>audited_clean</code>. Both were already healthy; reconstructing them would have been churn, not engineering.</li>
+        <li><strong><code>mpdavis/python-jose</code> (3,099 LOC):</strong> The scan confirmed live vulnerabilities (CVE-2026-85394, CVE-2026-120459, JWE padding oracle), and human triage marked it <code>abandoned_upstream</code> — not worth reconstructing when the ecosystem has moved to PyJWT/Authlib.</li>
+        <li><strong>Real overhead:</strong> In Zhiyi's <code>local-vault</code> benchmark, the Maintainer session used ~3&times; more tokens than a single-shot chat, and Group A missed two hard checks because <code>&lt;h7&gt;</code> was not bounded in its unit spec (closed in A1 after fixing the map). Deterministic gates enforce the map you write — if the human draws the wrong boundary, the system enforces the wrong boundary very neatly.</li>
+      </ul>
+
+      <h2>8. Where This Leads: From Wrapping LLMs to Ledge</h2>
+      <div class="with-note">
+        <p>
+          Zhiyi and ReHarn put a deterministic system <em>around</em> external LLMs. The next question is simpler and deeper: what happens if you build the model itself around the same rule from day one?
+        </p>
+        <aside class="sidenote">
+          <strong>Early research prototype:</strong> <code>Ledge</code> is an active experiment, not a drop-in replacement for frontier LLMs. It tests whether small, isolated world-model Sets can inherit human cuts directly.
+        </aside>
+      </div>
+      <p>
+        That is what we are building in <strong>Ledge</strong> (powered by <code>HomoSys</code>): instead of one monolithic predictor, a pure-stdlib deterministic core runs a single-slot <code>AgentRoom</code> where tiny, independent <strong>Micro-JEPA</strong> specialists (<code>~0.25M&ndash;2M</code> parameters each, node-token graph JEPAs with EMA target encoders and VICReg) enter one at a time, inspect typed code graphs, and write their understandings and <strong>differences</strong> onto a shared linear workbench.
+      </p>
+      <p>
+        When specialists disagree, <code>HomoSys</code> surfaces the difference as a <code>HumanCard</code>. The Human Trainer issues a <code>HumanCut</code>, which acts as a red-line supervision signal to forge the next generation (<code>Gen-N &rarr; Gen-(N+1)</code>) through a detachable training encoder &mdash; while every earlier generation stays frozen and unmutated as a verifiable fallback. A swappable local language shell (Gemma-IT CLI Box) sits strictly outside the core for translation only, with zero judgment authority.
+      </p>
+      <p>
+        Ledge has already been clean-room reconstructed through ReHarn's own KP4 gates (<code>CC &le; 6</code>, zero load events) and has forged its first <strong><code>Ledge-Main v1</code></strong> (47 Sets total): fusing a 4-generation cognitive <code>Main Base</code> pyramid (<code>15 &rarr; 5 &rarr; 2 &rarr; 1</code>, 23 Sets) with a complete 5-concept <code>zhiyimap</code> architectural chain (<code>ShellIsolation</code>, <code>TopDownDAG</code>, <code>BoundedEnvelope</code>, <code>TwoLevelRead</code>, <code>ExplicitPartiality</code>; <code>15 &rarr; 5 &rarr; 2 &rarr; 1</code>, 23 Sets). In live <code>AgentRoom</code> probes, <code>Ledge-Main v1</code> reports zero false alarms on unmodified <code>zhiyimap</code> while catching real shell-core leaks, DAG cycles, envelope budget breaches, fake citations, and cross-domain hard-brake traps &mdash; with all parent generations verified unmutated.
+      </p>
+
+      <h2>9. The Plain Lesson</h2>
+      <p>
+        Do not wait for predictive agents to magically grow experiential judgment, and do not throw away their speed by doing everything by hand. Put a deterministic system at the center, keep the human on the structural cuts, isolate the agent roles behind real walls, and fold every blind spot you discover back into the system as a mandatory check.
+      </p>
+      <p>
+        Human, Agent, and System — none is the sole main player, and the system gets stronger every round.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        All raw metrics, commit SHAs, and signed-off patches are archived in
+        <a href="https://github.com/Kai-Li-Solo-Dev/Kai-Li-Solo-Dev.github.io/blob/main/RESULTS.md">RESULTS.md</a> and <a href="results.json">results.json</a>.
+        Code: <a href="https://github.com/Kai-Li-Solo-Dev/ReHarn">ReHarn</a> (Apache-2.0) &middot;
+        <a href="https://github.com/Kai-Li-Solo-Dev/Zhiyi">Zhiyi</a>.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>

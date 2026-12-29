@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 395" width="880" height="395" role="img" aria-label="Inside ReHarn: Roles, Blindness and KP0-KP4">
+  <title>Inside ReHarn: Roles, Blindness and KP0-KP4</title>
+  <rect width="880" height="395" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">4. Inside ReHarn: Roles, Blindness &amp; KP0-KP4</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">legacy_root stays 100% read-only. Code Builder never sees test_blind.py.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <rect x="36" y="90" width="12" height="12" rx="2" fill="#263d37" stroke="#56be9e" stroke-width="1.4"/>
+  <text x="54.0" y="100.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">System</text>
+  <rect x="135" y="90" width="12" height="12" rx="2" fill="#3b3f45" stroke="#b3b1aa" stroke-width="1.4"/>
+  <text x="153.0" y="100.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Builder Role</text>
+  <rect x="260" y="90" width="12" height="12" rx="2" fill="#453b28" stroke="#e2b45d" stroke-width="1.4"/>
+  <text x="278.0" y="100.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Human</text>
+  <rect x="360" y="90" width="12" height="12" rx="2" fill="#2b3b4a" stroke="#78aee0" stroke-width="1.4"/>
+  <text x="378.0" y="100.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Cross-Family Auditor</text>
+  <rect x="540" y="90" width="12" height="12" rx="2" fill="#472f2e" stroke="#e07266" stroke-width="1.4"/>
+  <text x="558.0" y="100.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Blind Wall</text>
+  <rect x="36" y="122" width="176" height="78" rx="6" fill="#263d37" stroke="#56be9e" stroke-width="1.6"/>
+  <text x="50.0" y="146.0" fill="#56be9e" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP0</text>
+  <text x="50.0" y="168.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">System Scan</text>
+  <text x="50.0" y="186.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Map-to-Env</text>
+  <line x1="212.0" y1="161.0" x2="240.0" y2="161.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="238.0,156.5 238.0,165.5 246.0,161.0" fill="#b3b1aa"/>
+  <rect x="246" y="122" width="176" height="78" rx="6" fill="#3b3f45" stroke="#b3b1aa" stroke-width="1.6"/>
+  <text x="260.0" y="146.0" fill="#b3b1aa" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP1a</text>
+  <text x="260.0" y="168.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Scanner</text>
+  <text x="260.0" y="186.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Draft map</text>
+  <line x1="422.0" y1="161.0" x2="450.0" y2="161.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="448.0,156.5 448.0,165.5 456.0,161.0" fill="#b3b1aa"/>
+  <rect x="456" y="122" width="176" height="78" rx="6" fill="#453b28" stroke="#e2b45d" stroke-width="1.6"/>
+  <text x="470.0" y="146.0" fill="#e2b45d" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP1b (H1)</text>
+  <text x="470.0" y="168.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Human Cut</text>
+  <text x="470.0" y="186.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Lock preserve</text>
+  <line x1="632.0" y1="161.0" x2="660.0" y2="161.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="658.0,156.5 658.0,165.5 666.0,161.0" fill="#b3b1aa"/>
+  <rect x="666" y="122" width="176" height="78" rx="6" fill="#2b3b4a" stroke="#78aee0" stroke-width="1.6"/>
+  <text x="680.0" y="146.0" fill="#78aee0" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP1c</text>
+  <text x="680.0" y="168.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Auditor</text>
+  <text x="680.0" y="186.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Cold map audit</text>
+  <rect x="36" y="248" width="176" height="78" rx="6" fill="#3b3f45" stroke="#b3b1aa" stroke-width="1.6"/>
+  <text x="50.0" y="272.0" fill="#b3b1aa" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP2a</text>
+  <text x="50.0" y="294.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Architect</text>
+  <text x="50.0" y="312.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Spec + tests</text>
+  <line x1="212.0" y1="287.0" x2="240.0" y2="287.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="238.0,282.5 238.0,291.5 246.0,287.0" fill="#b3b1aa"/>
+  <rect x="246" y="248" width="176" height="78" rx="6" fill="#2b3b4a" stroke="#78aee0" stroke-width="1.6"/>
+  <text x="260.0" y="272.0" fill="#78aee0" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP2b</text>
+  <text x="260.0" y="294.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Auditor</text>
+  <text x="260.0" y="312.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Cold test audit</text>
+  <line x1="422.0" y1="287.0" x2="450.0" y2="287.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="448.0,282.5 448.0,291.5 456.0,287.0" fill="#b3b1aa"/>
+  <rect x="456" y="248" width="176" height="78" rx="6" fill="#472f2e" stroke="#e07266" stroke-width="1.6"/>
+  <text x="470.0" y="272.0" fill="#e07266" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP3</text>
+  <text x="470.0" y="294.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Code Builder</text>
+  <text x="470.0" y="312.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">BLIND to tests</text>
+  <line x1="632.0" y1="287.0" x2="660.0" y2="287.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="658.0,282.5 658.0,291.5 666.0,287.0" fill="#b3b1aa"/>
+  <rect x="666" y="248" width="176" height="78" rx="6" fill="#263d37" stroke="#56be9e" stroke-width="1.6"/>
+  <text x="680.0" y="272.0" fill="#56be9e" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">KP4</text>
+  <text x="680.0" y="294.0" fill="#e8e6e1" font-size="13" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Final Gate</text>
+  <text x="680.0" y="312.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">bwrap + HMAC</text>
+  <path d="M 754.0 200 L 754.0 224 L 124.0 224 L 124.0 242" fill="none" stroke="#b3b1aa" stroke-width="1.6"/>
+  <polygon points="119.5,240 128.5,240 124.0,248" fill="#b3b1aa"/>
+  <text x="440.0" y="218.0" fill="#b3b1aa" font-size="11" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Per-unit clean-room loop</text>
+  <line x1="439.0" y1="240" x2="439.0" y2="338" stroke="#e07266" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <text x="439.0" y="354.0" fill="#e07266" font-size="11" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">BLIND WALL (No test_blind.py)</text>
+  <text x="36.0" y="378.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Guarantees:  legacy_root read-only   |   preserve SHA-256 locked   |   Maintainer never hand-patches</text>
+</svg>

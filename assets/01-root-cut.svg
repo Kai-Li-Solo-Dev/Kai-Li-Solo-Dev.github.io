@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Multi-Layer Path Search: Agent Drift vs Direct Human Cut">
+  <title>Multi-Layer Path Search: Agent Drift vs Direct Human Cut</title>
+  <rect width="880" height="360" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">1. Many Paths Across Layers: Drift vs. Direct Cut</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">The right foundation is a -&gt; g -&gt; y. Without judgment, prediction zig-zags through wrong paths.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <text x="36.0" y="102.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">AGENT ALONE (TRIAL &amp; PATCH)</text>
+  <text x="36.0" y="118.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Wrong -&gt; wrong -&gt; patch -&gt; finally y</text>
+  <text x="92.0" y="138.0" fill="#8f8e88" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Layer 1</text>
+  <text x="226.0" y="138.0" fill="#8f8e88" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Layer 2</text>
+  <text x="360.0" y="138.0" fill="#8f8e88" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Layer 3</text>
+  <line x1="92.0" y1="166.0" x2="226.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="166.0" x2="226.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="166.0" x2="226.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="224.0" x2="226.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="224.0" x2="226.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="224.0" x2="226.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="282.0" x2="226.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="282.0" x2="226.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="282.0" x2="226.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="166.0" x2="360.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="166.0" x2="360.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="166.0" x2="360.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="224.0" x2="360.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="224.0" x2="360.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="224.0" x2="360.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="282.0" x2="360.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="282.0" x2="360.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="226.0" y1="282.0" x2="360.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="92.0" y1="224.0" x2="226.0" y2="166.0" stroke="#e07266" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="226.0" y1="166.0" x2="360.0" y2="166.0" stroke="#e07266" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="92.0" y1="282.0" x2="226.0" y2="224.0" stroke="#e07266" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="226.0" y1="224.0" x2="360.0" y2="282.0" stroke="#e07266" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="92.0" y1="224.0" x2="226.0" y2="224.0" stroke="#e07266" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="226.0" y1="224.0" x2="360.0" y2="224.0" stroke="#e07266" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="226.0" y="326.0" fill="#e07266" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">b -&gt; e -&gt; x (wrong)   |   c -&gt; f -&gt; z (wrong)   |   patches -&gt; y</text>
+  <circle cx="92.0" cy="166.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="92.0" y="170.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">a</text>
+  <circle cx="92.0" cy="224.0" r="16" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="92.0" y="228.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">b</text>
+  <circle cx="92.0" cy="282.0" r="16" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="92.0" y="286.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">c</text>
+  <circle cx="226.0" cy="166.0" r="16" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="226.0" y="170.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">e</text>
+  <circle cx="226.0" cy="224.0" r="16" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="226.0" y="228.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">f</text>
+  <circle cx="226.0" cy="282.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="226.0" y="286.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">g</text>
+  <circle cx="360.0" cy="166.0" r="16" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="360.0" y="170.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">x</text>
+  <text x="384.0" y="170.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">x</text>
+  <circle cx="360.0" cy="224.0" r="16" fill="#453b28" stroke="#e2b45d" stroke-width="1.8"/>
+  <text x="360.0" y="228.0" fill="#e2b45d" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">y</text>
+  <circle cx="360.0" cy="282.0" r="16" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="360.0" y="286.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">z</text>
+  <text x="384.0" y="286.0" fill="#e07266" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">x</text>
+  <line x1="440" y1="90" x2="440" y2="338" stroke="#4e535c" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="468.0" y="102.0" fill="#56be9e" font-size="12" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">HUMAN + AGENT (DIRECT CUT)</text>
+  <text x="468.0" y="118.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Agent surfaces map; human picks a -&gt; g -&gt; y</text>
+  <text x="524.0" y="138.0" fill="#8f8e88" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Layer 1</text>
+  <text x="658.0" y="138.0" fill="#8f8e88" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Layer 2</text>
+  <text x="792.0" y="138.0" fill="#8f8e88" font-size="10" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Layer 3</text>
+  <line x1="524.0" y1="166.0" x2="658.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="166.0" x2="658.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="166.0" x2="658.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="224.0" x2="658.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="224.0" x2="658.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="224.0" x2="658.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="282.0" x2="658.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="282.0" x2="658.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="282.0" x2="658.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="166.0" x2="792.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="166.0" x2="792.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="166.0" x2="792.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="224.0" x2="792.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="224.0" x2="792.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="224.0" x2="792.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="282.0" x2="792.0" y2="166.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="282.0" x2="792.0" y2="224.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="658.0" y1="282.0" x2="792.0" y2="282.0" stroke="#4e535c" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="524.0" y1="166.0" x2="658.0" y2="282.0" stroke="#56be9e" stroke-width="3.2"/>
+  <line x1="658.0" y1="282.0" x2="792.0" y2="224.0" stroke="#56be9e" stroke-width="3.2"/>
+  <text x="658.0" y="326.0" fill="#56be9e" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Direct cut:   a  -&gt;  g  -&gt;  y   (1st pass, zero patch layers)</text>
+  <circle cx="524.0" cy="166.0" r="16" fill="#263d37" stroke="#56be9e" stroke-width="1.8"/>
+  <text x="524.0" y="170.0" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">a</text>
+  <circle cx="524.0" cy="224.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="524.0" y="228.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">b</text>
+  <circle cx="524.0" cy="282.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="524.0" y="286.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">c</text>
+  <circle cx="658.0" cy="166.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="658.0" y="170.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">e</text>
+  <circle cx="658.0" cy="224.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="658.0" y="228.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">f</text>
+  <circle cx="658.0" cy="282.0" r="16" fill="#263d37" stroke="#56be9e" stroke-width="1.8"/>
+  <text x="658.0" y="286.0" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">g</text>
+  <circle cx="792.0" cy="166.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="792.0" y="170.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">x</text>
+  <circle cx="792.0" cy="224.0" r="16" fill="#263d37" stroke="#56be9e" stroke-width="1.8"/>
+  <text x="792.0" y="228.0" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">y</text>
+  <text x="824.0" y="228.0" fill="#56be9e" font-size="11" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">OK</text>
+  <circle cx="792.0" cy="282.0" r="16" fill="#3b3f45" stroke="#4e535c" stroke-width="1.8"/>
+  <text x="792.0" y="286.0" fill="#b3b1aa" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">z</text>
+</svg>

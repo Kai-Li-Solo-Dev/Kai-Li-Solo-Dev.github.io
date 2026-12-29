@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" aria-label="Zhiyi Benchmark and Self-Rebuild Complexity Ceiling">
+  <title>Zhiyi Benchmark and Self-Rebuild Complexity Ceiling</title>
+  <rect width="880" height="380" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">5. Zhiyi Results: Size &amp; Complexity Ceiling</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">local-vault benchmark (Rust + TS): Map transfers; deterministic gates cap complexity.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <text x="36.0" y="122.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">A — Zhiyi</text>
+  <rect x="225" y="108" width="93.6" height="20" rx="3" fill="#56be9e"/>
+  <text x="328.6" y="123.0" fill="#e8e6e1" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">396 nloc</text>
+  <rect x="706" y="106" width="138" height="24" rx="4" fill="#263d37" stroke="#56be9e" stroke-width="1"/>
+  <text x="775.0" y="122.0" fill="#56be9e" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Max CC 9 (0 &gt;10)</text>
+  <text x="36.0" y="168.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">A1 — Zhiyi (LoRA rebuild)</text>
+  <rect x="225" y="154" width="107.5" height="20" rx="3" fill="#56be9e"/>
+  <text x="342.5" y="169.0" fill="#e8e6e1" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">455 nloc</text>
+  <rect x="706" y="152" width="138" height="24" rx="4" fill="#263d37" stroke="#56be9e" stroke-width="1"/>
+  <text x="775.0" y="168.0" fill="#56be9e" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Max CC 10 (0 &gt;10)</text>
+  <text x="36.0" y="214.0" fill="#e8e6e1" font-size="12" font-weight="600" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">C — Opus + Map</text>
+  <rect x="225" y="200" width="304.9" height="20" rx="3" fill="#78aee0"/>
+  <text x="539.9" y="215.0" fill="#e8e6e1" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1,290 nloc</text>
+  <rect x="706" y="198" width="138" height="24" rx="4" fill="#472f2e" stroke="#e07266" stroke-width="1"/>
+  <text x="775.0" y="214.0" fill="#e07266" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Max CC 24 (7 &gt;10)</text>
+  <text x="36.0" y="260.0" fill="#e8e6e1" font-size="12" font-weight="600" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">B — Plain Opus</text>
+  <rect x="225" y="246" width="373.7" height="20" rx="3" fill="#e07266"/>
+  <text x="608.7" y="261.0" fill="#e8e6e1" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1,581 nloc</text>
+  <rect x="706" y="244" width="138" height="24" rx="4" fill="#472f2e" stroke="#e07266" stroke-width="1"/>
+  <text x="775.0" y="260.0" fill="#e07266" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Max CC 22 (8 &gt;10)</text>
+  <text x="36.0" y="306.0" fill="#e8e6e1" font-size="12" font-weight="600" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">D — Plain Haiku</text>
+  <rect x="225" y="292" width="356.7" height="20" rx="3" fill="#e07266"/>
+  <text x="591.7" y="307.0" fill="#e8e6e1" font-size="11" font-weight="700" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1,509 nloc</text>
+  <rect x="706" y="290" width="138" height="24" rx="4" fill="#472f2e" stroke="#e07266" stroke-width="1"/>
+  <text x="775.0" y="306.0" fill="#e07266" font-size="10" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Max CC 21 (12 &gt;10)</text>
+  <rect x="36" y="336" width="808" height="32" rx="5" fill="#263d37" stroke="#56be9e" stroke-width="1.2"/>
+  <text x="440.0" y="356.0" fill="#56be9e" font-size="11" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Zhiyi v0.1 -&gt; v0.2.0 self-rebuild:   18,574 -&gt; 9,292 LOC (-50%)   |   37 -&gt; 0 Core fn &gt; CC 10   |   0 deps</text>
+</svg>

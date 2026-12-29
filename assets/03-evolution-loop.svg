@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-label="The 4-Step Harness Evolution Loop">
+  <title>The 4-Step Harness Evolution Loop</title>
+  <rect width="880" height="290" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">3. The Harness Evolution Loop</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">How Zhiyi -&gt; Map-to-Zone -&gt; ReHarn turns every agent failure into a permanent gate.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <rect x="36" y="112" width="168" height="76" rx="7" fill="#472f2e" stroke="#e07266" stroke-width="1.8"/>
+  <text x="120.0" y="144.0" fill="#e07266" font-size="14" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1. Blind Spot</text>
+  <text x="120.0" y="166.0" fill="#e8e6e1" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Spot real failure</text>
+  <line x1="204.0" y1="150.0" x2="242.0" y2="150.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="240.0,145.5 240.0,154.5 248.0,150.0" fill="#b3b1aa"/>
+  <rect x="248" y="112" width="168" height="76" rx="7" fill="#453b28" stroke="#e2b45d" stroke-width="1.8"/>
+  <text x="332.0" y="144.0" fill="#e2b45d" font-size="14" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">2. Split Roles</text>
+  <text x="332.0" y="166.0" fill="#e8e6e1" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Redefine ownership</text>
+  <line x1="416.0" y1="150.0" x2="454.0" y2="150.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="452.0,145.5 452.0,154.5 460.0,150.0" fill="#b3b1aa"/>
+  <rect x="460" y="112" width="168" height="76" rx="7" fill="#2b3b4a" stroke="#78aee0" stroke-width="1.8"/>
+  <text x="544.0" y="144.0" fill="#78aee0" font-size="14" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">3. Build Tool</text>
+  <text x="544.0" y="166.0" fill="#e8e6e1" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Zero-LLM check</text>
+  <line x1="628.0" y1="150.0" x2="666.0" y2="150.0" stroke="#b3b1aa" stroke-width="1.8"/>
+  <polygon points="664.0,145.5 664.0,154.5 672.0,150.0" fill="#b3b1aa"/>
+  <rect x="672" y="112" width="168" height="76" rx="7" fill="#263d37" stroke="#56be9e" stroke-width="1.8"/>
+  <text x="756.0" y="144.0" fill="#56be9e" font-size="14" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">4. System Gate</text>
+  <text x="756.0" y="166.0" fill="#e8e6e1" font-size="11" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Mandatory function</text>
+  <path d="M 756.0 188 L 756.0 236 L 120.0 236 L 120.0 194" fill="none" stroke="#56be9e" stroke-width="1.8"/>
+  <polygon points="115.5,196 124.5,196 120.0,188" fill="#56be9e"/>
+  <rect x="290" y="222" width="300" height="28" rx="14" fill="#3b3f45" stroke="#56be9e" stroke-width="1.2"/>
+  <text x="440.0" y="240.0" fill="#56be9e" font-size="11" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Zhiyi  -&gt;  Map-to-Zone  -&gt;  ReHarn</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-label="ReHarn Self-Hardening Trajectory 0.4.2 to 0.6.0">
+  <title>ReHarn Self-Hardening Trajectory 0.4.2 to 0.6.0</title>
+  <rect width="880" height="330" fill="#32353a" rx="4"/>
+  <text x="36.0" y="40.0" fill="#e8e6e1" font-size="18" font-weight="700" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">7. Self-Hardening: ReHarn 0.4.2 -&gt; 0.6.0</text>
+  <text x="36.0" y="62.0" fill="#b3b1aa" font-size="12" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Five consecutive self-rebuilds through its own KP0-KP4 pipeline.</text>
+  <line x1="36" y1="76" x2="844" y2="76" stroke="#4e535c" stroke-width="1"/>
+  <line x1="90" y1="266.0" x2="810" y2="266.0" stroke="#4e535c" stroke-width="1"/>
+  <text x="78.0" y="270.0" fill="#8f8e88" font-size="11" font-weight="400" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">200</text>
+  <line x1="90" y1="220.4" x2="810" y2="220.4" stroke="#4e535c" stroke-width="1"/>
+  <text x="78.0" y="224.4" fill="#8f8e88" font-size="11" font-weight="400" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">350</text>
+  <line x1="90" y1="174.8" x2="810" y2="174.8" stroke="#4e535c" stroke-width="1"/>
+  <text x="78.0" y="178.8" fill="#8f8e88" font-size="11" font-weight="400" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">500</text>
+  <line x1="90" y1="129.2" x2="810" y2="129.2" stroke="#4e535c" stroke-width="1"/>
+  <text x="78.0" y="133.2" fill="#8f8e88" font-size="11" font-weight="400" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">650</text>
+  <text x="36.0" y="106.0" fill="#b3b1aa" font-size="11" font-weight="400" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Blind tests</text>
+  <path d="M 90.0 234.7 L 270.0 214.9 L 450.0 197.3 L 630.0 163.2 L 810.0 131.9" fill="none" stroke="#56be9e" stroke-width="3"/>
+  <circle cx="90.0" cy="234.7" r="6" fill="#32353a" stroke="#56be9e" stroke-width="3"/>
+  <text x="90.0" y="220.7" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">303</text>
+  <text x="90.0" y="286.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0.4.2</text>
+  <text x="90.0" y="302.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">CLI verbs</text>
+  <circle cx="270.0" cy="214.9" r="6" fill="#32353a" stroke="#56be9e" stroke-width="3"/>
+  <text x="270.0" y="200.9" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">368</text>
+  <text x="270.0" y="286.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0.4.3</text>
+  <text x="270.0" y="302.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Key custody</text>
+  <circle cx="450.0" cy="197.3" r="6" fill="#32353a" stroke="#56be9e" stroke-width="3"/>
+  <text x="450.0" y="183.3" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">426</text>
+  <text x="450.0" y="286.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0.4.4</text>
+  <text x="450.0" y="302.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">bwrap default</text>
+  <circle cx="630.0" cy="163.2" r="6" fill="#32353a" stroke="#56be9e" stroke-width="3"/>
+  <text x="630.0" y="149.2" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">538</text>
+  <text x="630.0" y="286.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0.5.0</text>
+  <text x="630.0" y="302.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">4-port Supply</text>
+  <circle cx="810.0" cy="131.9" r="6" fill="#32353a" stroke="#56be9e" stroke-width="3"/>
+  <text x="810.0" y="117.9" fill="#56be9e" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">641</text>
+  <text x="810.0" y="286.0" fill="#e8e6e1" font-size="12" font-weight="700" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0.6.0</text>
+  <text x="810.0" y="302.0" fill="#b3b1aa" font-size="10" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0 dark spots</text>
+</svg>

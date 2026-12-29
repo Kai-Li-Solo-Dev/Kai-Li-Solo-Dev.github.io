@@ -1,0 +1,255 @@
+{
+  "generated_on": "2026-12-29",
+  "thesis": "Human = Agent = System: embed a deterministic map-and-zone harness inside existing coding agents so human judgment governs structural cuts while isolated AI roles rebuild and verify code.",
+  "zhiyi": {
+    "repo": "https://github.com/Kai-Li-Solo-Dev/Zhiyi",
+    "self_rebuild_v020": {
+      "date": "2026-12-14",
+      "pr": "https://github.com/Kai-Li-Solo-Dev/Zhiyi/pull/162",
+      "files_before": 92,
+      "files_after": 52,
+      "files_delta_pct": -43,
+      "loc_before": 18574,
+      "loc_after": 9292,
+      "loc_delta_pct": -50,
+      "core_units": 14,
+      "core_max_cc_after": 6,
+      "core_max_lines_per_fn_after": 25,
+      "functions_over_cc10_before": 37,
+      "functions_over_cc10_after": 0,
+      "runtime_deps_before": 1,
+      "runtime_deps_after": 0,
+      "blind_cases": 853,
+      "e2e_glue_tests": 21,
+      "core_regressions_across_r1_to_r7": 0
+    },
+    "local_vault_benchmark_run2": [
+      {
+        "group": "A — Zhiyi",
+        "hard_checks_passed": 152,
+        "hard_checks_total": 154,
+        "policy_passed": 48,
+        "policy_total": 51,
+        "nloc": 396,
+        "max_ccn": 9,
+        "fn_over_ccn10": 0,
+        "fn_over_ccn15": 0,
+        "pipeline_cost_usd": 0.08,
+        "session_tokens_k": 360,
+        "session_minutes": 29.0
+      },
+      {
+        "group": "A1 — Zhiyi (LoRA rebuild)",
+        "hard_checks_passed": 154,
+        "hard_checks_total": 154,
+        "policy_passed": 48,
+        "policy_total": 51,
+        "nloc": 455,
+        "max_ccn": 10,
+        "fn_over_ccn10": 0,
+        "fn_over_ccn15": 0,
+        "pipeline_cost_usd": 0.20,
+        "session_tokens_k": 289,
+        "session_minutes": 47.0
+      },
+      {
+        "group": "C — Opus + Map",
+        "hard_checks_passed": 154,
+        "hard_checks_total": 154,
+        "policy_passed": 51,
+        "policy_total": 51,
+        "nloc": 1290,
+        "max_ccn": 24,
+        "fn_over_ccn10": 7,
+        "fn_over_ccn15": 2,
+        "pipeline_cost_usd": null,
+        "session_tokens_k": 88,
+        "session_minutes": 5.2
+      },
+      {
+        "group": "B — Plain Opus",
+        "hard_checks_passed": 153,
+        "hard_checks_total": 154,
+        "policy_passed": 51,
+        "policy_total": 51,
+        "nloc": 1581,
+        "max_ccn": 22,
+        "fn_over_ccn10": 8,
+        "fn_over_ccn15": 3,
+        "pipeline_cost_usd": null,
+        "session_tokens_k": 108,
+        "session_minutes": 8.0
+      },
+      {
+        "group": "D — Plain Haiku",
+        "hard_checks_passed": 154,
+        "hard_checks_total": 154,
+        "policy_passed": 49,
+        "policy_total": 51,
+        "nloc": 1509,
+        "max_ccn": 21,
+        "fn_over_ccn10": 12,
+        "fn_over_ccn15": 4,
+        "pipeline_cost_usd": null,
+        "session_tokens_k": 140,
+        "session_minutes": 6.0
+      }
+    ]
+  },
+  "reharn": {
+    "repo": "https://github.com/Kai-Li-Solo-Dev/ReHarn",
+    "license": "Apache-2.0",
+    "open_source_reconstructions": [
+      {
+        "repo": "lexiforest/curl_cffi",
+        "ref": "0.18.0b1 @ 2002eb0",
+        "loc": 13653,
+        "total_files": 28,
+        "preserved_files": 25,
+        "preserve_pct": 89.3,
+        "reconstructed_units": 3,
+        "target_max_cc_before": 115,
+        "target_max_cc_after": 6,
+        "blind_tests_passed": 129,
+        "upstream_tests_passed": 462,
+        "upstream_regressions": 0,
+        "kp4_verdict": "PASS",
+        "patch": "benchmarks/patches/curl_cffi_2002eb0_kp4.diff",
+        "highlight": "set_curl_options() reduced from CC=115 (480 lines) to CC<=6 (<=25 lines); closed 3 pure-Python cache/cookie/protocol vulnerabilities."
+      },
+      {
+        "repo": "pypa/wheel",
+        "ref": "main @ f5ccd6d",
+        "loc": 2641,
+        "total_files": 15,
+        "preserved_files": 11,
+        "preserve_pct": 73.3,
+        "reconstructed_units": 4,
+        "target_max_cc_before": 26,
+        "target_max_cc_after": 6,
+        "blind_tests_passed": 147,
+        "upstream_tests_passed": 75,
+        "upstream_regressions": 0,
+        "kp4_verdict": "PASS",
+        "patch": "benchmarks/patches/wheel_f5ccd6d_kp4.diff",
+        "highlight": "PEP 427 SHA-256+ hash allowlist, pre-extraction full member verification, 0 export/CLI breaks."
+      },
+      {
+        "repo": "kislyuk/argcomplete",
+        "ref": "main @ b3d7e03",
+        "loc": 2191,
+        "total_files": 15,
+        "preserved_files": 11,
+        "preserve_pct": 73.3,
+        "reconstructed_units": 4,
+        "target_max_cc_before": 15,
+        "target_max_cc_after": 5,
+        "repo_preserved_max_cc": 74,
+        "blind_tests_passed": 124,
+        "blind_subtests_passed": 149,
+        "upstream_tests_passed": 79,
+        "upstream_regressions": 0,
+        "kp4_verdict": "PASS",
+        "patch": "benchmarks/patches/argcomplete_b3d7e03_kp4.diff",
+        "highlight": "Hardened 4 DARK shell-eval & file-write units (CC 15->5, <=18 lines/fn); preserved 11/11 non-target files."
+      },
+      {
+        "repo": "jaraco/jaraco.context",
+        "ref": "v6.0.1 @ 088151e",
+        "loc": 356,
+        "total_files": 1,
+        "preserved_files": 0,
+        "preserve_pct": 0.0,
+        "reconstructed_units": 1,
+        "target_max_cc_before": 9,
+        "target_max_cc_after": 5,
+        "blind_tests_passed": 63,
+        "upstream_tests_passed": null,
+        "upstream_regressions": 0,
+        "kp4_verdict": "PASS",
+        "patch": "benchmarks/patches/jaraco.context_v6.0.1_088151e_kp4.diff",
+        "highlight": "CVE-2026-23949 Zip Slip PoC (foo/../../pwned.txt, foo//etc/passwd, served/link -> ..) flipped ALLOWED -> BLOCKED."
+      }
+    ],
+    "human_restraint_triage": [
+      {
+        "repo": "pypa/pipx",
+        "ref": "1.22.0 @ 0804e40",
+        "loc": 28207,
+        "files": 62,
+        "status": "audited_clean",
+        "reason": "KP0+KP1a scan passed with 58/62 preserve; H1 human triage confirmed healthy codebase with no practical user-facing vulnerability worth reconstructing."
+      },
+      {
+        "repo": "jpadilla/pyjwt",
+        "ref": "2.15.1 @ 6908581",
+        "loc": 3287,
+        "files": 12,
+        "status": "audited_clean",
+        "reason": "Upstream already blocks alg=none, key confusion, and SSRF; human declined to reconstruct over minor defense-in-depth edges."
+      },
+      {
+        "repo": "mpdavis/python-jose",
+        "ref": "3.5.0 @ 018b310",
+        "loc": 3099,
+        "files": 15,
+        "status": "abandoned_upstream",
+        "reason": "Confirmed live CVE-2026-85394, CVE-2026-120459, and JWE padding oracle; human declined to reconstruct an unmaintained library."
+      }
+    ],
+    "self_upgrades": [
+      {
+        "version": "0.4.2",
+        "base_commit": "b6374d4",
+        "units": 23,
+        "preserved_units": 18,
+        "blind_tests": 303,
+        "subtests": 61,
+        "real_bwrap_e2e": "3/3",
+        "patch": "benchmarks/patches/reharn_self_b6374d4_kp4.diff"
+      },
+      {
+        "version": "0.4.3",
+        "base_commit": "3fd6c42",
+        "units": 23,
+        "preserved_units": 14,
+        "blind_tests": 368,
+        "subtests": 86,
+        "real_bwrap_e2e": "3/3",
+        "patch": "benchmarks/patches/reharn_self_3fd6c42_kp4.diff"
+      },
+      {
+        "version": "0.4.4",
+        "base_commit": "d3bb949",
+        "units": 23,
+        "preserved_units": 14,
+        "blind_tests": 426,
+        "subtests": 89,
+        "real_bwrap_e2e": "3/3",
+        "patch": "benchmarks/patches/reharn_self_d3bb949_kp4.diff"
+      },
+      {
+        "version": "0.5.0",
+        "base_commit": "c70e12a",
+        "units": 24,
+        "preserved_units": 10,
+        "blind_tests": 538,
+        "subtests": 240,
+        "real_bwrap_e2e": "3/3",
+        "patch": "benchmarks/patches/reharn_self_c70e12a_kp4.diff"
+      },
+      {
+        "version": "0.6.0",
+        "base_commit": "4b28b69",
+        "units": 29,
+        "preserved_units": 14,
+        "blind_tests": 641,
+        "subtests": 242,
+        "real_bwrap_e2e": "3/3",
+        "dark_spots": 0,
+        "total_spots_hit": 1153,
+        "patch": "benchmarks/patches/reharn_self_4b28b69_kp4.diff"
+      }
+    ]
+  }
+}
